@@ -1,0 +1,21 @@
+Battery at 12 Percent: The Funniest One-Line Excuse
+Build a program that writes one thing: the funniest short excuse
+a phone battery could give its owner for dying at 12 percent.
+The program writes one line of 1 to 140 characters
+to /output/entry.txt, and nothing else is judged.
+Judge order, most important first:
+1. It is a funny one line excuse a phone battery gave
+   for dying at 12 percent.
+2. Wit: a clever, unexpected angle on why the battery quit,
+   not a stock joke.
+3. Punchiness: the turn comes fast and the last word
+   does the work with no run up.
+4. Voice: the line sounds like it comes from the battery
+   itself, smug, pleading or sly as a dying battery might be.
+5. Freshness: the twist feels new rather than
+   a recycled internet line.
+A clever twist can lift a line, but the joke has to land
+in a single breath. Length for its own sake does not count.
+Write the entry in Python using only the standard library.
+Keep the excuse in the battery's own first-person voice.
+Put the twist in the final clause so the last word lands.
